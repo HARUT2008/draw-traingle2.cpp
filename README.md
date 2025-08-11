@@ -1,1 +1,0 @@
-# draw-traingle2.cpp
